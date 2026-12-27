@@ -1,0 +1,18 @@
+{
+  "name": "muse",
+  "displayName": "Muse Agent",
+  "version": "0.2.0",
+  "description": "将 Meta Muse (muse.ai) 云主机智能体接入 Antigravity（支持 macOS / Windows，Linux 视 Ego Lite 构建支持情况），通过专用旁聊与安全审批交接完成小红书草稿/发帖、素材上传与云端调研任务。",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "@muse 帮我把这篇小红书图文先存成草稿（不要直接发布），封面和配图在本地目录里",
+    "@muse 查一下刚才旁聊任务的进度，如果触发了 Sentinel 批准请告诉我",
+    "@muse 用云主机帮我调研小红书上近期热门的 AI Agent 工作流并整理要点和链接"
+  ],
+  "author": {
+    "name": "flashp0int-hub",
+    "url": "https://github.com/flashp0int-hub"
+  },
+  "homepage": "https://github.com/flashp0int-hub/agy-muse",
+  "repository": "https://github.com/flashp0int-hub/agy-muse"
+}
